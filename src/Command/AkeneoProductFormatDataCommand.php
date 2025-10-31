@@ -65,6 +65,5 @@ class AkeneoProductFormatDataCommand extends Command
         $io->success('You have a new command! Now make it your own! Pass --help to see your options.allegro');
 
         return Command::SUCCESS;
-    }
-    
+    }    
 }
