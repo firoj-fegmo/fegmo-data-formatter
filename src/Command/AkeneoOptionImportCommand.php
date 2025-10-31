@@ -19,7 +19,6 @@ use App\Repository\AttributeOptionsRepository;
 class AkeneoOptionImportCommand extends Command
 {
     const attributeFile = "./public/data/attribute-options2.xlsx";
-
     public function __construct(
         private SpreadSheetReader $spreadSheetReader,
         private AttributeOptionsRepository $attributeOptionsRepository
